@@ -1,0 +1,41 @@
+# Mantiene activo el proyecto de Supabase "emprenlazo" (plan gratis).
+# Supabase pausa los proyectos gratis tras unos días sin actividad,
+# así que esto hace una consulta liviana dos veces por semana.
+# Usa solo la clave pública que la web ya recibe de sinergia-panel-config.
+name: Mantener Supabase activo
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"   # lunes 9:00 (Córdoba)
+    - cron: "0 12 * * 4"   # jueves 9:00 (Córdoba)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Consultar emprenlazo
+        env:
+          CONFIG_URL: https://ccxoadcldblgsuaywfwk.supabase.co/functions/v1/sinergia-panel-config
+        run: |
+          set -euo pipefail
+          cfg=$(curl -fsS --max-time 30 "$CONFIG_URL")
+          url=$(echo "$cfg" | jq -r '.url // empty')
+          key=$(echo "$cfg" | jq -r '.key // empty')
+          if [ -z "$url" ] || [ -z "$key" ]; then
+            echo "No se pudo leer la configuración pública. ¿El proyecto está pausado?"
+            exit 1
+          fi
+          echo "::add-mask::$key"
+          code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 \
+            -H "apikey: $key" -H "Authorization: Bearer $key" \
+            "$url/rest/v1/sinergia_contactos?select=id&limit=1")
+          echo "Respuesta de la base: HTTP $code"
+          if [ "$code" -ge 500 ] || [ "$code" = "000" ]; then
+            echo "La base no respondió. Revisá en Supabase si emprenlazo está pausado."
+            exit 1
+          fi
