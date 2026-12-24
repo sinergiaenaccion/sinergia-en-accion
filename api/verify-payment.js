@@ -1,4 +1,4 @@
-const PRODUCTS = { "SIN-WB-001": { name: "Delegar mejor. Construir autonomía.", env: "SINERGIA_PDF_URL_DELEGAR_AUTONOMIA", filename: "Sinergia_Delegar_mejor_Construir_autonomia.pdf" } };
+const PRODUCTS = require("./_products.js");
 const json = (res, status, body) => { res.status(status).setHeader("Content-Type", "application/json"); res.end(JSON.stringify(body)); };
 const b64url = value => Buffer.from(value).toString("base64url");
 
@@ -92,6 +92,7 @@ module.exports = async (req, res) => {
       downloads: [{
         productId,
         name: PRODUCTS[productId].name,
+        label: PRODUCTS[productId].label,
         downloadUrl: siteUrl ? siteUrl + downloadUrl : downloadUrl
       }]
     });

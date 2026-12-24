@@ -1,6 +1,4 @@
-const PRODUCTS = {
-  "SIN-WB-001": { name: "Delegar mejor. Construir autonomía.", price: 19900, env: "SINERGIA_PDF_URL_DELEGAR_AUTONOMIA", filename: "Sinergia_Delegar_mejor_Construir_autonomia.pdf" }
-};
+const PRODUCTS = require("./_products.js");
 const json = (res, status, body) => { res.status(status).setHeader("Content-Type", "application/json"); res.end(JSON.stringify(body)); };
 const validEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 const money = n => Math.max(0, Math.round(Number(n) || 0));
@@ -31,13 +29,13 @@ async function supabaseRpc(name, body) {
 module.exports = async (req, res) => {
   if (req.method !== "POST") return json(res, 405, { error: "Método no permitido." });
   if (!process.env.MP_ACCESS_TOKEN) return json(res, 503, { error: "Mercado Pago todavía no está configurado." });
-  if (!process.env.SINERGIA_SITE_URL || !process.env.SINERGIA_API_BASE_URL || !process.env.SINERGIA_PDF_URL_DELEGAR_AUTONOMIA || !process.env.SINERGIA_DOWNLOAD_SECRET) {
-    return json(res, 503, { error: "El checkout está en preparación. Todavía falta configurar la entrega segura o las URLs de confirmación. No se realizó ningún cobro." });
+  const productId = String(req.body?.productId || "SIN-WB-001");
+  const product = PRODUCTS[productId];
+  if (!product) return json(res, 400, { error: "Producto no válido." });
+  if (!process.env.SINERGIA_SITE_URL || !process.env.SINERGIA_API_BASE_URL || !process.env[product.env] || !process.env.SINERGIA_DOWNLOAD_SECRET || !(product.price > 0)) {
+    return json(res, 503, { error: "El checkout está en preparación. Todavía falta configurar la entrega segura, el precio o las URLs de confirmación. No se realizó ningún cobro." });
   }
   try {
-    const productId = String(req.body?.productId || "SIN-WB-001");
-    const product = PRODUCTS[productId];
-    if (!product) return json(res, 400, { error: "Producto no válido." });
     const email = String(req.body?.email || "").trim().toLowerCase();
     if (!validEmail(email)) return json(res, 400, { error: "Ingresá un email válido para identificar tu compra." });
     const couponCode = String(req.body?.coupon || "").trim().toUpperCase();
@@ -60,7 +58,7 @@ module.exports = async (req, res) => {
     }
     const siteUrl = process.env.SINERGIA_SITE_URL.replace(/\/$/, "");
     const apiUrl = process.env.SINERGIA_API_BASE_URL.replace(/\/$/, "");
-    const items = [{ id: productId, title: product.name, description: "Workbook digital de Sinergia en Acción", quantity: 1, currency_id: "ARS", unit_price: total }];
+    const items = [{ id: productId, title: product.name, description: product.description, quantity: 1, currency_id: "ARS", unit_price: total }];
     const preference = {
       items, external_reference: orderId,
       payer: { email },
