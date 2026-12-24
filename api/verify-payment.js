@@ -1,9 +1,10 @@
+const CONFIG = require("./_config.js");
 const PRODUCTS = require("./_products.js");
 const json = (res, status, body) => { res.status(status).setHeader("Content-Type", "application/json"); res.end(JSON.stringify(body)); };
 const b64url = value => Buffer.from(value).toString("base64url");
 
 async function sign(payload) {
-  const secret = process.env.SINERGIA_DOWNLOAD_SECRET;
+  const secret = CONFIG.downloadSecret();
   if (!secret) throw new Error("Falta SINERGIA_DOWNLOAD_SECRET");
   const crypto = await import("node:crypto");
   return crypto.createHmac("sha256", secret).update(payload).digest("base64url");
@@ -84,7 +85,7 @@ module.exports = async (req, res) => {
 
     const payload = JSON.stringify({ order: orderId, products: [productId], exp: Date.now() + 15 * 60 * 1000 });
     const token = b64url(payload) + "." + await sign(payload);
-    const siteUrl = (process.env.SINERGIA_SITE_URL || "").replace(/\/$/, "");
+    const siteUrl = CONFIG.siteUrl();
     const downloadUrl = "/api/download?token=" + encodeURIComponent(token) + "&product=" + encodeURIComponent(productId);
 
     return json(res, 200, {

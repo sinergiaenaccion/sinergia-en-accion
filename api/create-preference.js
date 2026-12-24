@@ -1,4 +1,5 @@
 const PRODUCTS = require("./_products.js");
+const CONFIG = require("./_config.js");
 const json = (res, status, body) => { res.status(status).setHeader("Content-Type", "application/json"); res.end(JSON.stringify(body)); };
 const validEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 const money = n => Math.max(0, Math.round(Number(n) || 0));
@@ -32,7 +33,7 @@ module.exports = async (req, res) => {
   const productId = String(req.body?.productId || "SIN-WB-001");
   const product = PRODUCTS[productId];
   if (!product) return json(res, 400, { error: "Producto no válido." });
-  if (!process.env.SINERGIA_SITE_URL || !process.env.SINERGIA_API_BASE_URL || !process.env[product.env] || !process.env.SINERGIA_DOWNLOAD_SECRET || !(product.price > 0)) {
+  if (!process.env[product.env] || !CONFIG.downloadSecret() || !(product.price > 0)) {
     return json(res, 503, { error: "El checkout está en preparación. Todavía falta configurar la entrega segura, el precio o las URLs de confirmación. No se realizó ningún cobro." });
   }
   try {
@@ -56,8 +57,8 @@ module.exports = async (req, res) => {
       if (giftCode) await supabaseRpc("release_sinergia_gift_card_reservation", { p_order_id: orderId });
       return json(res, 400, { error: "El saldo de la gift card cubre el total. Escribinos por WhatsApp y verificaremos la compra para entregarte el archivo." });
     }
-    const siteUrl = process.env.SINERGIA_SITE_URL.replace(/\/$/, "");
-    const apiUrl = process.env.SINERGIA_API_BASE_URL.replace(/\/$/, "");
+    const siteUrl = CONFIG.siteUrl();
+    const apiUrl = CONFIG.apiUrl();
     const items = [{ id: productId, title: product.name, description: product.description, quantity: 1, currency_id: "ARS", unit_price: total }];
     const preference = {
       items, external_reference: orderId,

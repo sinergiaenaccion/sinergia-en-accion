@@ -20,9 +20,9 @@
 Configurar en Production y Preview según corresponda; no guardar secretos en el repositorio:
 - `MP_ACCESS_TOKEN`: token privado de Mercado Pago.
 - `MP_WEBHOOK_SECRET`: secreto de firma de notificaciones de Mercado Pago.
-- `SINERGIA_SITE_URL`: URL canónica pública del sitio, sin barra final.
-- `SINERGIA_API_BASE_URL`: URL pública donde viven las funciones API, sin barra final.
-- `SINERGIA_DOWNLOAD_SECRET`: secreto aleatorio largo para firmar enlaces temporales.
+- `SINERGIA_SITE_URL` (opcional): URL pública del sitio, sin barra final. Si falta, se usa https://sinergia-metodo-preview.vercel.app.
+- `SINERGIA_API_BASE_URL` (opcional): URL de las funciones API. Si falta, se usa la misma que el sitio.
+- `SINERGIA_DOWNLOAD_SECRET` (opcional): secreto para firmar los enlaces de descarga. Si falta, se deriva de `MP_ACCESS_TOKEN`.
 - `SINERGIA_PDF_URL_DELEGAR_AUTONOMIA`: URL privada o firmada del PDF final; no usar una URL pública indexable.
 - `SINERGIA_COUPONS_JSON`: objeto JSON de cupones, por ejemplo:
   `{"LANZAMIENTO10":{"type":"percent","value":10,"enabled":true},"BONO3000":{"type":"fixed","value":3000,"enabled":true}}`

@@ -1,8 +1,10 @@
+const CONFIG = require("./_config.js");
 const PRODUCTS = require("./_products.js");
 async function verify(payload, signature) {
-  if (!process.env.SINERGIA_DOWNLOAD_SECRET) return false;
+  const secret = CONFIG.downloadSecret();
+  if (!secret) return false;
   const crypto = await import("node:crypto");
-  const expected = crypto.createHmac("sha256", process.env.SINERGIA_DOWNLOAD_SECRET).update(payload).digest("base64url");
+  const expected = crypto.createHmac("sha256", secret).update(payload).digest("base64url");
   const a = Buffer.from(expected), b = Buffer.from(signature);
   return a.length === b.length && crypto.timingSafeEqual(a, b);
 }
