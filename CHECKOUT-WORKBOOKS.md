@@ -13,7 +13,7 @@
 - ID: `SIN-KIT-001` (catálogo en `api/_products.js`, compartido por checkout, verificación y descarga).
 - Entrega: un ZIP con la guía PDF, el Word de plantillas y prompts y la planilla de métricas.
 - Variable propia: `SINERGIA_FILE_URL_KIT_ATENCION` con la ubicación privada del ZIP.
-- Precio en pesos: campo `price` del producto. Mientras sea 0 el checkout responde "en preparación" y la tarjeta deriva a WhatsApp, sin cobrar.
+- Precio en pesos: campo `price` del producto (hoy $29.900). Si es 0, el checkout responde "en preparación" y la tarjeta deriva a WhatsApp, sin cobrar.
 - Flujo igual al de MUSA: tarjeta → `/api/create-preference` → Mercado Pago → `digital-success.html` → `/api/verify-payment` (solo pagos aprobados) → `/api/download` con enlace firmado de 15 minutos.
 
 ## Variables de entorno requeridas en Vercel
