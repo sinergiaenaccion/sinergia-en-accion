@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-CANALES": {
+    name: "Cada contacto cuenta · Kit de atención al cliente en todos los canales",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de calidad por canal",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_CANALES",
+    filename: "Sinergia_Kit_Cada_contacto_cuenta.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
