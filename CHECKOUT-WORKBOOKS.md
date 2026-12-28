@@ -55,3 +55,10 @@ Configurar el webhook de pagos apuntando a `SINERGIA_API_BASE_URL/api/webhook` y
 - Probar en sandbox/credenciales de prueba: aprobación, rechazo, pendiente, cupón inválido, gift card parcial, doble intento, vencimiento del enlace y descarga del PDF.
 - Revisar las notificaciones reales de Mercado Pago y la entrega.
 - Confirmar acceso al proyecto Vercel, despliegue y dominio. Un commit en GitHub por sí solo no significa que el checkout esté publicado.
+
+
+## Kit Ventas que avanzan
+
+- ID: `SIN-KIT-003`. Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
+- Variable propia: `SINERGIA_FILE_URL_KIT_VENTAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitVentasHotmart`, `data-hotmart-pending`).

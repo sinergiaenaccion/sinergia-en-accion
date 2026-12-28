@@ -29,5 +29,15 @@ module.exports = {
     filename: "Sinergia_Kit_Conversaciones_que_lideran.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-003": {
+    name: "Ventas que avanzan · Kit de técnicas de venta para el local, WhatsApp y redes",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de ventas",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_VENTAS",
+    filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
