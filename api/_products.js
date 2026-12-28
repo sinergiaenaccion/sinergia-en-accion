@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-COBRANZAS": {
+    name: "Cobranzas que cuidan · Kit para cobrar a tiempo sin perder clientes",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de cobranzas",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_COBRANZAS",
+    filename: "Sinergia_Kit_Cobranzas_que_cuidan.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
