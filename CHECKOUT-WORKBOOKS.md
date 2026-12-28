@@ -62,3 +62,10 @@ Configurar el webhook de pagos apuntando a `SINERGIA_API_BASE_URL/api/webhook` y
 - ID: `SIN-KIT-003`. Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
 - Variable propia: `SINERGIA_FILE_URL_KIT_VENTAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
 - Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitVentasHotmart`, `data-hotmart-pending`).
+
+## Kit Manuales que se usan
+
+- ID: `SIN-KIT-MANUALES`. Mismo flujo que los otros kits. Precio propuesto: $29.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, las plantillas, modelos y prompts en PDF y Word, y la planilla de mapa de procesos y capacitación.
+- Variable propia: `SINERGIA_FILE_URL_KIT_MANUALES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitManualesHotmart`, `data-hotmart-pending`).

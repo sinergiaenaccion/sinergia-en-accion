@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-MANUALES": {
+    name: "Manuales que se usan · Kit de procedimientos y capacitación para pymes",
+    description: "Kit digital de Sinergia en Acción: guía PDF, plantillas, modelos y prompts en PDF y Word y planilla de mapa de procesos y capacitación",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_MANUALES",
+    filename: "Sinergia_Kit_Manuales_que_se_usan.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
