@@ -69,3 +69,31 @@ Configurar el webhook de pagos apuntando a `SINERGIA_API_BASE_URL/api/webhook` y
 - ID: `SIN-KIT-COBRANZAS`. Mismo flujo que los otros kits. Precio propuesto: $29.900 (pendiente de confirmar).
 - Variable propia: `SINERGIA_FILE_URL_KIT_COBRANZAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
 - Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitCobranzasHotmart`, `data-hotmart-pending`).
+
+## Kit Bienvenidas que retienen
+
+- ID: `SIN-KIT-BIENVENIDAS` (ID con nombre y no con número, para no chocar con otros kits que se preparan en paralelo). Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, los mensajes, formatos y prompts en PDF y Word, y la planilla de seguimiento de ingresos.
+- Variable propia: `SINERGIA_FILE_URL_KIT_BIENVENIDAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitBienvHotmart`, `data-hotmart-pending`).
+
+## Kit Cada contacto cuenta
+
+- ID: `SIN-KIT-CANALES`. Mismo flujo que los otros kits. Precio propuesto: $29.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, los guiones, formatos y prompts en PDF y Word, y la planilla de calidad por canal.
+- Variable propia: `SINERGIA_FILE_URL_KIT_CANALES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitCanalesHotmart`, `data-hotmart-pending`).
+
+## Kit Quedarse por elección
+
+- ID: `SIN-KIT-BAJAS`. Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, los guiones, formatos y prompts en PDF y Word, y la planilla de pedidos de baja.
+- Variable propia: `SINERGIA_FILE_URL_KIT_BAJAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitBajasHotmart`, `data-hotmart-pending`).
+
+## Kit Reuniones que rinden
+
+- ID: `SIN-KIT-REUNIONES`. Mismo flujo que los otros kits. Precio propuesto: $29.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, los formatos, frases y prompts en PDF y Word, y la planilla de reuniones y acuerdos.
+- Variable propia: `SINERGIA_FILE_URL_KIT_REUNIONES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitReunionesHotmart`, `data-hotmart-pending`).

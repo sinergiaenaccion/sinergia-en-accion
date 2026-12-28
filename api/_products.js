@@ -49,5 +49,45 @@ module.exports = {
     filename: "Sinergia_Kit_Cobranzas_que_cuidan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-BIENVENIDAS": {
+    name: "Bienvenidas que retienen · Kit de incorporación de personal para los primeros 90 días",
+    description: "Kit digital de Sinergia en Acción: guía PDF, mensajes, formatos y prompts en PDF y Word y planilla de seguimiento de ingresos",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_BIENVENIDAS",
+    filename: "Sinergia_Kit_Bienvenidas_que_retienen.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-CANALES": {
+    name: "Cada contacto cuenta · Kit de atención al cliente en todos los canales",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de calidad por canal",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_CANALES",
+    filename: "Sinergia_Kit_Cada_contacto_cuenta.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-BAJAS": {
+    name: "Quedarse por elección · Kit para retener clientes que piden la baja",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de pedidos de baja",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_BAJAS",
+    filename: "Sinergia_Kit_Quedarse_por_eleccion.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-REUNIONES": {
+    name: "Reuniones que rinden · Kit de reuniones de equipo cortas, ordenadas y con acuerdos",
+    description: "Kit digital de Sinergia en Acción: guía PDF, formatos, frases y prompts en PDF y Word y planilla de reuniones y acuerdos",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_REUNIONES",
+    filename: "Sinergia_Kit_Reuniones_que_rinden.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
