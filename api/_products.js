@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-BAJAS": {
+    name: "Quedarse por elección · Kit para retener clientes que piden la baja",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de pedidos de baja",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_BAJAS",
+    filename: "Sinergia_Kit_Quedarse_por_eleccion.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
