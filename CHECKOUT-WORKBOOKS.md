@@ -97,3 +97,17 @@ Configurar el webhook de pagos apuntando a `SINERGIA_API_BASE_URL/api/webhook` y
 - Entrega: un ZIP con la guía PDF, los formatos, frases y prompts en PDF y Word, y la planilla de reuniones y acuerdos.
 - Variable propia: `SINERGIA_FILE_URL_KIT_REUNIONES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
 - Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitReunionesHotmart`, `data-hotmart-pending`).
+
+## Kit Manuales que se usan
+
+- ID: `SIN-KIT-MANUALES`. Mismo flujo que los otros kits. Precio: $29.900 (USD 19 en Hotmart).
+- Entrega: un ZIP con la guía PDF, las plantillas, modelos y prompts en PDF y Word, y la planilla de mapa de procesos y capacitación.
+- Variable propia: `SINERGIA_FILE_URL_KIT_MANUALES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitManualesHotmart`, `data-hotmart-pending`).
+
+## Kit Clientes que te encuentran
+
+- ID: `SIN-KIT-CLIENTES`. Mismo flujo que los otros kits. Precio: $37.900 (USD 24 en Hotmart).
+- Entrega: un ZIP con la guía PDF, los guiones, formatos y prompts en PDF y Word, y la planilla de nuevos clientes.
+- Variable propia: `SINERGIA_FILE_URL_KIT_CLIENTES` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitClientesHotmart`, `data-hotmart-pending`).
