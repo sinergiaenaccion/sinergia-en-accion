@@ -89,5 +89,25 @@ module.exports = {
     filename: "Sinergia_Kit_Reuniones_que_rinden.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-MANUALES": {
+    name: "Manuales que se usan · Kit de procedimientos y capacitación para pymes",
+    description: "Kit digital de Sinergia en Acción: guía PDF, plantillas, modelos y prompts en PDF y Word y planilla de mapa de procesos y capacitación",
+    // Precio en pesos argentinos que cobra Mercado Pago (confirmado por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_MANUALES",
+    filename: "Sinergia_Kit_Manuales_que_se_usan.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-CLIENTES": {
+    name: "Clientes que te encuentran · Kit para atraer clientes nuevos a tu negocio",
+    description: "Kit digital de Sinergia en Acción: guía PDF, guiones, formatos y prompts en PDF y Word y planilla de nuevos clientes",
+    // Precio en pesos argentinos que cobra Mercado Pago (confirmado por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_CLIENTES",
+    filename: "Sinergia_Kit_Clientes_que_te_encuentran.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
