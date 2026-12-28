@@ -62,3 +62,10 @@ Configurar el webhook de pagos apuntando a `SINERGIA_API_BASE_URL/api/webhook` y
 - ID: `SIN-KIT-003`. Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
 - Variable propia: `SINERGIA_FILE_URL_KIT_VENTAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
 - Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitVentasHotmart`, `data-hotmart-pending`).
+
+## Kit Bienvenidas que retienen
+
+- ID: `SIN-KIT-BIENVENIDAS` (ID con nombre y no con número, para no chocar con otros kits que se preparan en paralelo). Mismo flujo que los otros kits. Precio propuesto: $37.900 (pendiente de confirmar).
+- Entrega: un ZIP con la guía PDF, los mensajes, formatos y prompts en PDF y Word, y la planilla de seguimiento de ingresos.
+- Variable propia: `SINERGIA_FILE_URL_KIT_BIENVENIDAS` con la ubicación privada del ZIP. Mientras falte, el botón no cobra y deriva a WhatsApp.
+- Link de Hotmart: pendiente hasta que el producto se apruebe en Hotmart. Mientras tanto, el enlace del exterior va a WhatsApp (`#kitBienvHotmart`, `data-hotmart-pending`).

@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-BIENVENIDAS": {
+    name: "Bienvenidas que retienen · Kit de incorporación de personal para los primeros 90 días",
+    description: "Kit digital de Sinergia en Acción: guía PDF, mensajes, formatos y prompts en PDF y Word y planilla de seguimiento de ingresos",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 37900,
+    env: "SINERGIA_FILE_URL_KIT_BIENVENIDAS",
+    filename: "Sinergia_Kit_Bienvenidas_que_retienen.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
