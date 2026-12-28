@@ -39,5 +39,15 @@ module.exports = {
     filename: "Sinergia_Kit_Ventas_que_avanzan.zip",
     contentType: "application/zip",
     label: "Descargar el kit completo (ZIP)"
+  },
+  "SIN-KIT-REUNIONES": {
+    name: "Reuniones que rinden · Kit de reuniones de equipo cortas, ordenadas y con acuerdos",
+    description: "Kit digital de Sinergia en Acción: guía PDF, formatos, frases y prompts en PDF y Word y planilla de reuniones y acuerdos",
+    // Precio en pesos argentinos que cobra Mercado Pago (propuesto, pendiente de confirmar por Fabi).
+    price: 29900,
+    env: "SINERGIA_FILE_URL_KIT_REUNIONES",
+    filename: "Sinergia_Kit_Reuniones_que_rinden.zip",
+    contentType: "application/zip",
+    label: "Descargar el kit completo (ZIP)"
   }
 };
